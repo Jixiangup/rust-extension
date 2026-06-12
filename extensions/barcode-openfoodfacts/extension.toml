@@ -1,0 +1,13 @@
+id = "barcode.openfoodfacts"
+api_version = "0.0.1"
+version = "0.1.0"
+
+[config]
+"fixture.product_name" = "Example Cola"
+"fixture.brand" = "Jixiang Labs"
+
+[permissions]
+http_allowed_hosts = ["world.openfoodfacts.org"]
+
+[[capabilities]]
+point = "barcode.lookup"

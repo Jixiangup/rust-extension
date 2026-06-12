@@ -1,0 +1,15 @@
+package jixiangup:extension;
+
+interface host {
+    log: func(level: string, message: string);
+    get-config: func(key: string) -> option<string>;
+    cache-get: func(key: string) -> option<string>;
+    cache-set: func(key: string, value: string);
+    http-get: func(url: string) -> result<string, string>;
+}
+
+world extension {
+    import host;
+
+    export invoke: func(request: list<u8>) -> result<list<u8>, string>;
+}
